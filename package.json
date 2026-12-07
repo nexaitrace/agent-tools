@@ -1,0 +1,21 @@
+{
+  "name": "@nexaitrace/agent-tools",
+  "version": "0.1.0",
+  "description": "MCP server with free tools for AI agent developers: convert tool definitions between OpenAI, Anthropic, Gemini and MCP, and find silent failures in agent traces. Runs locally.",
+  "mcpName": "io.github.nexaitrace/agent-tools",
+  "type": "module",
+  "bin": { "nexaitrace-agent-tools": "server.js" },
+  "files": ["server.js", "lib/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test \"test/*.test.mjs\"" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "keywords": ["mcp", "mcp-server", "ai-agents", "function-calling", "tool-calling", "opentelemetry", "llm-observability", "openai", "anthropic", "gemini", "langgraph"],
+  "homepage": "https://nexaitrace.com/tools/",
+  "repository": { "type": "git", "url": "git+https://github.com/nexaitrace/agent-tools.git" },
+  "bugs": { "url": "https://github.com/nexaitrace/agent-tools/issues" },
+  "author": "NexSevai Technologies <hello@nexsevai.com> (https://nexaitrace.com)",
+  "license": "MIT"
+}
