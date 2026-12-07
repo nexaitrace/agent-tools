@@ -1,5 +1,7 @@
 # NexAITrace agent tools (MCP server)
 
+[![NexAITrace agent tools MCP server](https://glama.ai/mcp/servers/nexaitrace/agent-tools/badge)](https://glama.ai/mcp/servers/nexaitrace/agent-tools)
+
 Two free tools for people building AI agents, as an MCP server your coding agent (Claude Code, Cursor, VS Code
 Copilot, Windsurf, Claude Desktop and others) can call directly. Everything runs on your machine; nothing is sent
 anywhere.
@@ -37,6 +39,12 @@ claude mcp add nexaitrace-tools -- npx -y @nexaitrace/agent-tools
 ```
 
 On Windows, if `npx` isn't found, use `"command": "cmd", "args": ["/c", "npx", "-y", "@nexaitrace/agent-tools"]`.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/nexaitrace/agent-tools). There you can browse its tools,
+check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you
+install anything.
 
 ## Try it
 
